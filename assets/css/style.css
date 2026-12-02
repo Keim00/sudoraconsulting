@@ -272,7 +272,7 @@ ul.list li::marker { color: var(--accent-2); }
 /* ---------- Kortit ---------- */
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 22px;
 }
 .card {
