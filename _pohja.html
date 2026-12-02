@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  POHJA UUDELLE SIVULLE
+  1. Kopioi tämä tiedosto ja nimeä uudelleen, esim. "ratkaisut.html"
+     (pienet kirjaimet, ei välilyöntejä eikä ääkkösiä tiedostonimessä)
+  2. Vaihda <title> ja sivun otsikko (PAGE-HERO)
+  3. Kirjoita tekstit palikoihin. Poista palikat joita et tarvitse,
+     kopioi ja liitä niitä joita tarvitset useamman.
+  4. Lisää halutessasi linkki navigaatioon KAIKKIIN sivuihin
+     (kohta "NAVIGAATIO" -> uusi <li>-rivi)
+  5. Avaa tiedosto selaimessa tuplaklikkaamalla ja katso miltä näyttää
+  Vinkki: lisää mihin tahansa elementtiin class="reveal", niin se
+  liukuu näkyviin rullatessa.
+  ============================================================
+-->
+<html lang="fi" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIVUN NIMI – Sudora Consulting</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGAATIO (sama jokaisella sivulla) ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="logo-mark">S</span>Sudora <span class="light">Consulting</span></a>
+      <button class="nav-toggle" aria-label="Valikko" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="palvelut.html">Palvelut</a></li>
+        <li><a href="meista.html">Meistä</a></li>
+        <li><a href="yhteystiedot.html">Yhteystiedot</a></li>
+        <!-- Uusi linkki: <li><a href="uusi-sivu.html">Uusi sivu</a></li> -->
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== PALIKKA: PAGE-HERO (sivun otsikko) ========== -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Pieni yläotsikko</span>
+        <h1>Sivun <span class="gradient-text">pääotsikko</span></h1>
+        <p class="lead">Lyhyt ingressi, joka kertoo mistä sivulla on kyse. Yksi tai kaksi virkettä riittää.</p>
+      </div>
+    </section>
+
+    <!-- ========== PALIKKA: LEIPÄTEKSTI ========== -->
+    <section class="section">
+      <div class="container prose reveal">
+        <h2>Väliotsikko</h2>
+        <p>Tähän kirjoitat varsinaista tekstiä. Jokainen kappale omien &lt;p&gt;-tagien sisään.</p>
+        <p>Toinen kappale. <strong>Lihavointi</strong> ja <em>kursiivi</em> toimivat näin. Linkki toimii <a href="index.html">näin</a>.</p>
+        <ul class="list">
+          <li>Luettelon kohta yksi</li>
+          <li>Luettelon kohta kaksi</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== PALIKKA: KAKSI SARAKETTA (teksti + kuva) ========== -->
+    <!-- section-alt antaa osiolle hieman eri taustan -->
+    <section class="section section-alt">
+      <div class="container two-col">
+        <div class="reveal">
+          <h2>Teksti vasemmalla</h2>
+          <p class="muted">Kuvaileva teksti. Oikealla oleva laatikko on koriste – sen tilalle voi laittaa kuvan:
+            &lt;img src="assets/img/kuva.jpg" alt="kuvaus"&gt;</p>
+        </div>
+        <div class="visual reveal">
+          <!-- <img src="assets/img/kuva.jpg" alt="Kuvaus"> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PALIKKA: KORTIT (2–4 kpl) ========== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Korttiosion otsikko</h2>
+          <p>Lyhyt kuvaus korteista.</p>
+        </div>
+        <div class="card-grid">
+          <div class="card reveal">
+            <div class="icon">🚀</div>
+            <h3>Kortti 1</h3>
+            <p>Kortin teksti. Ikonin voi vaihtaa mihin tahansa emojiin.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon">📊</div>
+            <h3>Kortti 2</h3>
+            <p>Kortin teksti.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon">🤝</div>
+            <h3>Kortti 3</h3>
+            <p>Kortin teksti.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PALIKKA: VAIHEET (numeroituu automaattisesti) ========== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><h2>Näin se toimii</h2></div>
+        <div class="steps">
+          <div class="step reveal"><div><h3>Ensimmäinen vaihe</h3><p>Vaiheen kuvaus.</p></div></div>
+          <div class="step reveal"><div><h3>Toinen vaihe</h3><p>Vaiheen kuvaus.</p></div></div>
+          <div class="step reveal"><div><h3>Kolmas vaihe</h3><p>Vaiheen kuvaus.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PALIKKA: LAINAUS / NOSTO ========== -->
+    <section class="section">
+      <div class="container reveal">
+        <blockquote class="quote">
+          "Iso ajatus tai asiakkaan kommentti, joka halutaan nostaa esiin."
+          <cite>— Nimi, titteli</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ========== PALIKKA: KOROSTUSLAATIKKO ========== -->
+    <section class="section">
+      <div class="container reveal">
+        <div class="highlight-box">
+          <h3>Tärkeä huomio</h3>
+          <p class="muted">Gradienttireunainen laatikko asioille, jotka halutaan erottaa muusta tekstistä.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PALIKKA: NUMEROT ========== -->
+    <section class="section">
+      <div class="container">
+        <div class="stats">
+          <div class="stat reveal"><div class="num gradient-text">50+</div><div class="label">Selite</div></div>
+          <div class="stat reveal"><div class="num gradient-text">10</div><div class="label">Selite</div></div>
+          <div class="stat reveal"><div class="num gradient-text">98%</div><div class="label">Selite</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PALIKKA: CTA (toimintakehote sivun loppuun) ========== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Kiinnostuitko?</h2>
+          <p>Kehote, joka ohjaa lukijan seuraavaan askeleeseen.</p>
+          <div class="btn-row">
+            <a href="yhteystiedot.html" class="btn btn-primary">Ota yhteyttä →</a>
+            <a href="index.html" class="btn btn-ghost">Etusivulle</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER (sama jokaisella sivulla) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span data-year>2026</span> Sudora Consulting</div>
+      <div class="footer-links">
+        <a href="palvelut.html">Palvelut</a>
+        <a href="meista.html">Meistä</a>
+        <a href="yhteystiedot.html">Yhteystiedot</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
