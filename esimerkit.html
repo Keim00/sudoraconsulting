@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fi" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esimerkkejä – Sudora Consulting</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGAATIO (sama jokaisella sivulla) ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="logo-mark">S</span>Sudora <span class="light">Consulting</span></a>
+      <button class="nav-toggle" aria-label="Valikko" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="palvelut.html">Palvelut</a></li>
+        <!-- Esimerkkejä-alavalikon aiheet tulevat tiedostosta assets/js/esimerkit.js -->
+        <li class="has-dropdown"><a href="esimerkit.html">Esimerkkejä</a><ul class="dropdown" data-esimerkit-valikko></ul></li>
+        <li><a href="meista.html">Meistä</a></li>
+        <li><a href="yhteystiedot.html">Yhteystiedot</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Esimerkkejä</span>
+        <h1>Tyypillisiä haasteita – ja <span class="gradient-text">miten ne ratkaistaan</span></h1>
+        <p class="lead">Konkreettisia esimerkkejä tilanteista, joita kohtaamme yrityksissä, ja tavoista joilla niitä on ratkaistu.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Kortit luodaan automaattisesti tiedoston assets/js/esimerkit.js listasta -->
+        <div class="card-grid" data-esimerkit-kortit></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Tunnistitko oman tilanteesi?</h2>
+          <p>Kerro haasteestasi, niin katsotaan yhdessä mikä ratkaisu sopisi juuri teille.</p>
+          <div class="btn-row">
+            <a href="yhteystiedot.html" class="btn btn-primary">Ota yhteyttä →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (sama jokaisella sivulla) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span data-year>2026</span> Sudora Consulting</div>
+      <div class="footer-links">
+        <a href="palvelut.html">Palvelut</a>
+        <a href="esimerkit.html">Esimerkkejä</a>
+        <a href="meista.html">Meistä</a>
+        <a href="yhteystiedot.html">Yhteystiedot</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/esimerkit.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
