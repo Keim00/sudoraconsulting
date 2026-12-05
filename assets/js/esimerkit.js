@@ -20,4 +20,10 @@ const ESIMERKIT = [
     ikoni: "🔒",
     kuvaus: "Tyypilliset tietosuojan sudenkuopat yrityksissä ja käytännön tapoja korjata ne.",
   },
+  {
+    nimi: "Tekoäly",
+    sivu: "esimerkit-tekoaly.html",
+    ikoni: "🤖",
+    kuvaus: "Chatbotit, sisäinen tietohaku (RAG), integraatiot (MCP) ja yrityksen omat kielimallit.",
+  },
 ];

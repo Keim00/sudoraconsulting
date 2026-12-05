@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fi" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tekoäly – Esimerkkejä – Sudora Consulting</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGAATIO (sama jokaisella sivulla) ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="logo-mark">S</span>Sudora <span class="light">Consulting</span></a>
+      <button class="nav-toggle" aria-label="Valikko" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="palvelut.html">Palvelut</a></li>
+        <!-- Esimerkkejä-alavalikon aiheet tulevat tiedostosta assets/js/esimerkit.js -->
+        <li class="has-dropdown"><a href="esimerkit.html">Esimerkkejä</a><ul class="dropdown" data-esimerkit-valikko></ul></li>
+        <li><a href="meista.html">Meistä</a></li>
+        <li><a href="yhteystiedot.html">Yhteystiedot</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!--
+    ============================================================
+    ESIMERKKISIVU: TEKOÄLY / LLM
+    Tekstit ovat luonnoksia – muokkaa vapaasti.
+    Rakenne:  1) otsikko  2) Palvelut-kortit (mitä tarjoamme)
+              3) Esimerkit (ongelma → ratkaisu → hyöty)
+              4) Näin etenemme (vaiheet)  5) Tietoturva-nosto
+              6) Yhteydenottokehote
+    Uusi esimerkki = kopioi yksi <div class="example">...</div> -lohko.
+    Uusi palvelu = kopioi yksi <div class="card reveal">...</div> -lohko (max 4 riville).
+    ============================================================
+  -->
+  <main>
+
+    <!-- ===== 1. OTSIKKO ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Esimerkkejä · Tekoäly / LLM</span>
+        <h1>Kielimallit töihin – <span class="gradient-text">yrityksen omilla ehdoilla</span></h1>
+        <p class="lead">Tekoäly on hyödyllisimmillään, kun se tuntee yrityksen oman tiedon, puhuu sen järjestelmien kanssa ja toimii sovituissa rajoissa. Rakennamme kielimalleihin perustuvia ratkaisuja, jotka sopivat juuri teidän tarpeisiinne.</p>
+      </div>
+    </section>
+
+    <!-- ===== 2. PALVELUT ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Mitä tarjoamme</h2>
+          <p>Neljä tapaa hyödyntää kielimalleja liiketoiminnassa.</p>
+        </div>
+        <div class="card-grid">
+          <div class="card reveal">
+            <div class="icon">💬</div>
+            <h3>Chatbotit ja asiakaspalvelu</h3>
+            <p>Verkkosivujen chat, sähköpostin vastausluonnokset ja puhelinvastaajat, jotka vastaavat yrityksen omien tietojen pohjalta ja siirtävät vaikeat tapaukset ihmiselle.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon">🔎</div>
+            <h3>Sisäinen tietohaku (RAG)</h3>
+            <p>Kysy ohjeilta, sopimuksilta ja dokumenteilta luonnollisella kielellä. Vastaus perustuu yrityksen omaan aineistoon ja kertoo lähteensä.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon">🔌</div>
+            <h3>Integraatiot (MCP)</h3>
+            <p>Kielimalli yhdistetään turvallisesti CRM:ään, toiminnanohjaukseen tai tikettijärjestelmään, jolloin se voi hakea tietoa ja hoitaa tehtäviä niiden kautta.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon">🧠</div>
+            <h3>Räätälöidyt omat mallit</h3>
+            <p>Avoimen lähdekoodin malli hienosäädettynä (fine-tuning) yrityksen omaan sanastoon ja tehtäviin. Ajetaan omalla palvelimella tai EU-pilvessä.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. ESIMERKIT ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Esimerkkejä ratkaisuista</h2>
+          <p>Ongelma, ratkaisu ja mitä sillä saavutetaan.</p>
+        </div>
+        <div class="examples">
+
+          <!-- ----- ESIMERKKI (kopioi tämä lohko uutta esimerkkiä varten) ----- -->
+          <div class="example reveal">
+            <h3>Asiakaspalvelun chatbot</h3>
+            <div class="example-grid">
+              <div><span class="tag tag-problem">Ongelma</span><p>Asiakkaat kysyvät samoja asioita aukioloajoista, toimitusajoista ja palautuksista, myös virka-ajan ulkopuolella.</p></div>
+              <div><span class="tag tag-solution">Ratkaisu</span><p>Verkkosivujen chatbot vastaa yrityksen omien ohjeiden ja tuotetietojen pohjalta ja ohjaa monimutkaiset tapaukset asiakaspalvelijalle valmiin yhteenvedon kera.</p></div>
+              <div><span class="tag tag-benefit">Hyöty</span><p>Vastaukset ympäri vuorokauden ja vähemmän rutiinikyselyitä henkilöstölle.</p></div>
+            </div>
+          </div>
+          <!-- ----- ESIMERKKI LOPPUU ----- -->
+
+          <div class="example reveal">
+            <h3>"Missä se ohje olikaan?"</h3>
+            <div class="example-grid">
+              <div><span class="tag tag-problem">Ongelma</span><p>Tieto on hajallaan jaetuissa kansioissa, intranetissä ja sähköposteissa. Uudet työntekijät kyselevät kokeneemmilta.</p></div>
+              <div><span class="tag tag-solution">Ratkaisu</span><p>RAG-pohjainen hakuavustaja, joka indeksoi yrityksen dokumentit ja vastaa kysymyksiin viitaten alkuperäiseen lähteeseen. Käyttöoikeudet säilyvät ennallaan.</p></div>
+              <div><span class="tag tag-benefit">Hyöty</span><p>Nopeampi perehdytys ja vähemmän aikaa tiedon etsimiseen.</p></div>
+            </div>
+          </div>
+
+          <div class="example reveal">
+            <h3>Tekoälyavustaja omiin järjestelmiin</h3>
+            <div class="example-grid">
+              <div><span class="tag tag-problem">Ongelma</span><p>Myyjä hyppii CRM:n, laskutuksen ja varastojärjestelmän välillä selvittääkseen yhden asiakkaan tilanteen.</p></div>
+              <div><span class="tag tag-solution">Ratkaisu</span><p>MCP-rajapinnan kautta kielimalli saa rajatun pääsyn järjestelmiin: "Mikä on asiakkaan X avoin tilanne?" kokoaa tiedot yhteen vastaukseen.</p></div>
+              <div><span class="tag tag-benefit">Hyöty</span><p>Yksi käyttöliittymä useaan järjestelmään ja nopeampi asiakaspalvelu.</p></div>
+            </div>
+          </div>
+
+          <div class="example reveal">
+            <h3>Luottamuksellinen data, oma malli</h3>
+            <div class="example-grid">
+              <div><span class="tag tag-problem">Ongelma</span><p>Aineistoa (esim. potilas-, asiakas- tai sopimustietoja) ei voi lähettää ulkoisiin pilvipalveluihin, ja yleiset mallit eivät tunne alan termejä.</p></div>
+              <div><span class="tag tag-solution">Ratkaisu</span><p>Avoimen lähdekoodin kielimalli hienosäädetään yrityksen omalla aineistolla ja ajetaan omalla palvelimella tai EU-alueen pilvessä.</p></div>
+              <div><span class="tag tag-benefit">Hyöty</span><p>Data pysyy omassa hallinnassa, ja malli osaa yrityksen kielen ja käytännöt.</p></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. NÄIN ETENEMME ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><h2>Näin etenemme</h2></div>
+        <div class="steps">
+          <div class="step reveal"><div><h3>Kartoitus</h3><p>Selvitetään, missä tekoäly tuo eniten hyötyä ja millaista dataa on käytettävissä.</p></div></div>
+          <div class="step reveal"><div><h3>Prototyyppi</h3><p>Rakennetaan nopeasti toimiva kokeilu omalla aineistolla, jotta hyöty voidaan arvioida ennen isompaa investointia.</p></div></div>
+          <div class="step reveal"><div><h3>Käyttöönotto</h3><p>Ratkaisu viedään tuotantoon, integroidaan olemassa oleviin järjestelmiin ja henkilöstö opastetaan.</p></div></div>
+          <div class="step reveal"><div><h3>Seuranta ja kehitys</h3><p>Vastausten laatua mitataan ja ratkaisua parannetaan käytöstä saadun palautteen perusteella.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. TIETOTURVA-NOSTO ===== -->
+    <section class="section">
+      <div class="container reveal">
+        <div class="highlight-box">
+          <h3>Tietoturva ja vastuullisuus edellä</h3>
+          <ul class="list">
+            <li>Mallin valinta tarpeen mukaan: kaupallinen pilvipalvelu tai oma avoimen lähdekoodin malli</li>
+            <li>Data EU:ssa tai omalla palvelimella, käyttöoikeudet ja lokitus kunnossa</li>
+            <li>GDPR- ja EU:n tekoälyasetuksen (AI Act) vaatimukset huomioitu suunnittelusta asti – katso myös <a href="esimerkit-gdpr.html">GDPR-esimerkit</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. YHTEYDENOTTO ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Mitä tekoäly voisi tehdä teillä?</h2>
+          <p>Kerro tarpeestanne, niin arvioidaan yhdessä, mikä ratkaisu kannattaa toteuttaa ensin.</p>
+          <div class="btn-row">
+            <a href="yhteystiedot.html" class="btn btn-primary">Ota yhteyttä →</a>
+            <a href="esimerkit.html" class="btn btn-ghost">Muut esimerkit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER (sama jokaisella sivulla) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <span data-year>2026</span> Sudora Consulting</div>
+      <div class="footer-links">
+        <a href="palvelut.html">Palvelut</a>
+        <a href="esimerkit.html">Esimerkkejä</a>
+        <a href="meista.html">Meistä</a>
+        <a href="yhteystiedot.html">Yhteystiedot</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/esimerkit.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

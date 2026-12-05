@@ -44,16 +44,17 @@ Yläpalkin **Esimerkkejä**-kohdan alavalikko ja Esimerkkejä-sivun kortit lueta
 | `esimerkit.html` | Kokoomasivu, kortit tulevat automaattisesti listasta |
 | `esimerkit-automaatio.html` | Automaatio-esimerkit |
 | `esimerkit-gdpr.html` | GDPR-esimerkit |
+| `esimerkit-tekoaly.html` | Tekoäly / LLM -palvelut ja -esimerkit |
 
 **Tekstin muokkaus:** avaa sivu ja kirjoita tagien väliin, esim. `<p>oma teksti tähän</p>`.
 Esimerkkisivuilla jokainen tapaus on `<div class="example">`-lohko (Ongelma → Ratkaisu → Hyöty).
 Uusi tapaus = kopioi yksi lohko ja muuta tekstit.
 
-**Uusi aihe (esim. Tekoäly):**
-1. Kopioi `esimerkit-automaatio.html` → `esimerkit-tekoaly.html` ja muuta tekstit.
+**Uusi aihe (esim. Tietoturva):**
+1. Kopioi `esimerkit-automaatio.html` → `esimerkit-tietoturva.html` ja muuta tekstit.
 2. Lisää `assets/js/esimerkit.js`-listaan rivi:
    ```js
-   { nimi: "Tekoäly", sivu: "esimerkit-tekoaly.html", ikoni: "🤖", kuvaus: "Lyhyt kuvaus." },
+   { nimi: "Tietoturva", sivu: "esimerkit-tietoturva.html", ikoni: "🛡️", kuvaus: "Lyhyt kuvaus." },
    ```
 
 ## Julkaisu GitHub Pagesiin (kerran)
